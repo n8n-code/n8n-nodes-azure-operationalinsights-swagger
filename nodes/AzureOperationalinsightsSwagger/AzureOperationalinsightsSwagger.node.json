@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureOperationalinsightsSwagger",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-operationalinsights-swagger"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-operationalinsights-swagger?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
